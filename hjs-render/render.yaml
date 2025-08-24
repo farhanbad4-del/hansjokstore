@@ -1,0 +1,16 @@
+
+services:
+  - type: web
+    name: hansjok-store
+    env: node
+    plan: free
+    region: singapore
+    autoDeploy: true
+    buildCommand: "npm install"
+    startCommand: "node server.js"
+    envVars:
+      - key: MERCHANT_ID
+        sync: false
+      - key: SECRET
+        sync: false
+    healthCheckPath: /health

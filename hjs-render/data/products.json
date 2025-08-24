@@ -1,0 +1,384 @@
+{
+  "games": [
+    {
+      "id": "mobile-legends",
+      "name": "Mobile Legends",
+      "publisher": "Moonton",
+      "needs_server": true,
+      "server_placeholder": "Server ID (angka)",
+      "tujuan_placeholder": "User ID (angka)",
+      "items": [
+        {
+          "sku": "ml11",
+          "label": "11 Diamonds",
+          "price_idr": 3200
+        },
+        {
+          "sku": "ml56",
+          "label": "56 Diamonds",
+          "price_idr": 15800
+        },
+        {
+          "sku": "ml86",
+          "label": "86 Diamonds",
+          "price_idr": 23200
+        },
+        {
+          "sku": "ml172",
+          "label": "172 Diamonds",
+          "price_idr": 46200
+        },
+        {
+          "sku": "ml257",
+          "label": "257 Diamonds",
+          "price_idr": 69500
+        },
+        {
+          "sku": "ml344",
+          "label": "344 Diamonds",
+          "price_idr": 92800
+        },
+        {
+          "sku": "ml429",
+          "label": "429 Diamonds",
+          "price_idr": 116500
+        },
+        {
+          "sku": "ml514",
+          "label": "514 Diamonds",
+          "price_idr": 139800
+        },
+        {
+          "sku": "ml706",
+          "label": "706 Diamonds",
+          "price_idr": 191000
+        },
+        {
+          "sku": "ml963",
+          "label": "963 Diamonds",
+          "price_idr": 255000
+        }
+      ]
+    },
+    {
+      "id": "pubg-mobile",
+      "name": "PUBG Mobile",
+      "publisher": "Tencent",
+      "needs_server": false,
+      "server_placeholder": "",
+      "tujuan_placeholder": "Player ID (angka)",
+      "items": [
+        {
+          "sku": "pubg60",
+          "label": "60 UC",
+          "price_idr": 14500
+        },
+        {
+          "sku": "pubg300",
+          "label": "300+25 UC",
+          "price_idr": 69500
+        },
+        {
+          "sku": "pubg600",
+          "label": "600+60 UC",
+          "price_idr": 129000
+        },
+        {
+          "sku": "pubg1500",
+          "label": "1500+180 UC",
+          "price_idr": 309000
+        },
+        {
+          "sku": "pubg3000",
+          "label": "3000+420 UC",
+          "price_idr": 615000
+        }
+      ]
+    },
+    {
+      "id": "free-fire",
+      "name": "Free Fire",
+      "publisher": "Garena",
+      "needs_server": false,
+      "server_placeholder": "",
+      "tujuan_placeholder": "Player ID (angka)",
+      "items": [
+        {
+          "sku": "ff5",
+          "label": "5 Diamonds",
+          "price_idr": 3000
+        },
+        {
+          "sku": "ff12",
+          "label": "12 Diamonds",
+          "price_idr": 6500
+        },
+        {
+          "sku": "ff50",
+          "label": "50 Diamonds",
+          "price_idr": 23500
+        },
+        {
+          "sku": "ff70",
+          "label": "70 Diamonds",
+          "price_idr": 32000
+        },
+        {
+          "sku": "ff140",
+          "label": "140 Diamonds",
+          "price_idr": 64000
+        },
+        {
+          "sku": "ff355",
+          "label": "355 Diamonds",
+          "price_idr": 158000
+        },
+        {
+          "sku": "ff720",
+          "label": "720 Diamonds",
+          "price_idr": 315000
+        }
+      ]
+    },
+    {
+      "id": "free-fire-max",
+      "name": "Free Fire Max",
+      "publisher": "Garena",
+      "needs_server": false,
+      "server_placeholder": "",
+      "tujuan_placeholder": "Player ID (angka)",
+      "items": [
+        {
+          "sku": "ffm12",
+          "label": "12 Diamonds",
+          "price_idr": 6500
+        },
+        {
+          "sku": "ffm70",
+          "label": "70 Diamonds",
+          "price_idr": 32000
+        },
+        {
+          "sku": "ffm140",
+          "label": "140 Diamonds",
+          "price_idr": 64000
+        },
+        {
+          "sku": "ffm720",
+          "label": "720 Diamonds",
+          "price_idr": 315000
+        }
+      ]
+    },
+    {
+      "id": "delta-force-mobile",
+      "name": "Delta Force Mobile",
+      "publisher": "TiMi",
+      "needs_server": false,
+      "server_placeholder": "",
+      "tujuan_placeholder": "Player ID",
+      "items": [
+        {
+          "sku": "dfm60",
+          "label": "60 Credits",
+          "price_idr": 15000
+        },
+        {
+          "sku": "dfm300",
+          "label": "300 Credits",
+          "price_idr": 72000
+        },
+        {
+          "sku": "dfm620",
+          "label": "620 Credits",
+          "price_idr": 148000
+        }
+      ]
+    },
+    {
+      "id": "arena-breakout-infinite",
+      "name": "Arena Breakout Infinite",
+      "publisher": "MoreFun Studios",
+      "needs_server": false,
+      "server_placeholder": "",
+      "tujuan_placeholder": "Character ID",
+      "items": [
+        {
+          "sku": "abi500",
+          "label": "500 Bonds",
+          "price_idr": 65000
+        },
+        {
+          "sku": "abi1100",
+          "label": "1100 Bonds",
+          "price_idr": 135000
+        },
+        {
+          "sku": "abi2400",
+          "label": "2400 Bonds",
+          "price_idr": 285000
+        }
+      ]
+    },
+    {
+      "id": "magic-chess-gogo",
+      "name": "Magic Chess Go Go",
+      "publisher": "Casual",
+      "needs_server": false,
+      "server_placeholder": "",
+      "tujuan_placeholder": "Player ID",
+      "items": [
+        {
+          "sku": "mc50",
+          "label": "50 Gems",
+          "price_idr": 12000
+        },
+        {
+          "sku": "mc250",
+          "label": "250 Gems",
+          "price_idr": 56000
+        },
+        {
+          "sku": "mc500",
+          "label": "500 Gems",
+          "price_idr": 112000
+        }
+      ]
+    },
+    {
+      "id": "honor-of-kings",
+      "name": "Honor Of Kings",
+      "publisher": "Tencent",
+      "needs_server": false,
+      "server_placeholder": "",
+      "tujuan_placeholder": "Open ID",
+      "items": [
+        {
+          "sku": "hok10",
+          "label": "10 Tokens",
+          "price_idr": 18000
+        },
+        {
+          "sku": "hok50",
+          "label": "50 Tokens",
+          "price_idr": 86000
+        },
+        {
+          "sku": "hok100",
+          "label": "100 Tokens",
+          "price_idr": 170000
+        }
+      ]
+    },
+    {
+      "id": "blood-strike",
+      "name": "Blood Strike",
+      "publisher": "NetEase",
+      "needs_server": false,
+      "server_placeholder": "",
+      "tujuan_placeholder": "Player ID",
+      "items": [
+        {
+          "sku": "bs60",
+          "label": "60 Credits",
+          "price_idr": 15000
+        },
+        {
+          "sku": "bs300",
+          "label": "300 Credits",
+          "price_idr": 72000
+        },
+        {
+          "sku": "bs620",
+          "label": "620 Credits",
+          "price_idr": 148000
+        }
+      ]
+    },
+    {
+      "id": "genshin-impact",
+      "name": "Genshin Impact",
+      "publisher": "HoYoverse",
+      "needs_server": true,
+      "server_placeholder": "Server (Asia/NA/EU/TW)",
+      "tujuan_placeholder": "UID (angka)",
+      "items": [
+        {
+          "sku": "gi60",
+          "label": "60 Crystals",
+          "price_idr": 15000
+        },
+        {
+          "sku": "gi330",
+          "label": "330 Crystals",
+          "price_idr": 78000
+        },
+        {
+          "sku": "gi980",
+          "label": "980 Crystals",
+          "price_idr": 225000
+        },
+        {
+          "sku": "gi1980",
+          "label": "1980 Crystals",
+          "price_idr": 450000
+        }
+      ]
+    },
+    {
+      "id": "valorant",
+      "name": "Valorant",
+      "publisher": "Riot Games",
+      "needs_server": false,
+      "server_placeholder": "",
+      "tujuan_placeholder": "Riot ID#Tagline",
+      "items": [
+        {
+          "sku": "val125",
+          "label": "125 VP",
+          "price_idr": 20000
+        },
+        {
+          "sku": "val420",
+          "label": "420 VP",
+          "price_idr": 65000
+        },
+        {
+          "sku": "val700",
+          "label": "700 VP",
+          "price_idr": 110000
+        },
+        {
+          "sku": "val1375",
+          "label": "1375 VP",
+          "price_idr": 205000
+        }
+      ]
+    },
+    {
+      "id": "point-blank",
+      "name": "Point Blank",
+      "publisher": "Zepetto",
+      "needs_server": false,
+      "server_placeholder": "",
+      "tujuan_placeholder": "Player ID",
+      "items": [
+        {
+          "sku": "pb1200",
+          "label": "1200 Cash",
+          "price_idr": 24000
+        },
+        {
+          "sku": "pb6000",
+          "label": "6000 Cash",
+          "price_idr": 110000
+        },
+        {
+          "sku": "pb12000",
+          "label": "12000 Cash",
+          "price_idr": 215000
+        }
+      ]
+    }
+  ]
+}
